@@ -21,7 +21,7 @@ Industrial controls & PLC specialist turned founder. I build **[MIRA](https://gi
 
 - **[MIRA](https://github.com/Mikecranesync/MIRA)** — Universal AI assistant for industrial maintenance. Answers technician questions with exact OEM manual citations, plant equipment context, and closed-loop CMMS work-order write-back.
 - **Clean-Room OEM Knowledge + Deterministic Knowledge Graph** — 111+ verified OEM packs (13,700+ structured facts) and a 9,900+ entity / 34,000+ relationship deterministic industrial Knowledge Graph.
-- **Hardwired External Safety Interlocks** — Deterministic `<1 ms` OSHA/NFPA safety and OT read-only guards enforced *outside* the language model.
+- **Pre-Model Safety Guardrails** — Deterministic `<1 ms` OSHA 1910.147 / NFPA 70E software screening (`mira-safety-guard`) paired with separate OT read-only guardrails (`guardrails.py`), enforced outside the LLM (supplements — never replaces — physical LOTO and site procedures).
 - **Cloud SaaS + Air-Gapped Edge** — Model-agnostic architecture running both cloud flagships and `$0` local `<2B` offline neuro-symbolic models for air-gapped plants.
 
 ---
